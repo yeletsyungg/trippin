@@ -1,14 +1,30 @@
-# CI/CD Projects
+<div align="center">
 
-Учебные проекты по CI/CD в GitHub Actions.
+# myNotes
 
-## Список заданий
+**Учебные проекты · Практические работы · Разработка**
 
-| № | Задание | Репозиторий |
-|---|---------|-------------|
-| 1 | Первый Pipeline | (https://github.com/yeletsyungg/my-first-cicd) |
-| 2 | Пайплайн для Python |(https://github.com/yeletsyungg/my-python-app) | 
-| 3 | Node.js / TypeScript REST API |(https://github.com/yeletsyungg/my-node-app)| 
-| 4 | Go |(https://github.com/yeletsyungg/my-go-app) | 
-| 5 | Rust CLI | (https://github.com/yeletsyungg/my-rust-app) | 
-| 6 | PHP + MySQL |(https://github.com/yeletsyungg/my-php-app) | 
+Коллекция учебных проектов, практических заданий и заметок  
+по разработке, автоматизации и системному администрированию.
+
+</div>
+
+---
+
+## Направления
+
+| Проект | Описание |
+|:---|:---|
+| 🗄️ [MySQL Projects](./MySQL-Projects/) | Базы данных, SQL-запросы и практика |
+| ⚙️ [CI/CD Projects](./CI-CD-Projects/) | GitHub Actions и автоматизация |
+| 🐳 [Docker Compose](./Docker-Compose-Projects/) | Контейнеризация и развёртывание |
+| 💻 [MyScript](./MyScript/) | Скрипты и системные утилиты |
+
+---
+
+## Технологии
+
+```text
+MySQL          Docker          Docker Compose
+Git            GitHub Actions  Bash
+PowerShell     VS Code         WSL
