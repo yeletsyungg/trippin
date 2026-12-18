@@ -22,7 +22,7 @@
 
 ---
 
-#Технологии
+##Технологии
 
 ```text
 MySQL          Docker          Docker Compose
