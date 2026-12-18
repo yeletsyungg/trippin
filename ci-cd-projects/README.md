@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CI/CD Projects
 
 Учебные проекты по CI/CD в GitHub Actions.
@@ -21,3 +22,19 @@ https://github.com/yeletsyungg/my-python-app !
 https://github.com/yeletsyungg/my-node-app !
 https://github.com/yeletsyungg/my-go-app !
 https://github.com/yeletsyungg/my-first-cicd !
+=======
+1.  https://github.com/yeletsyungg/my-php-app   !
+2.  https://github.com/yeletsyungg/my-rust-app  !
+3.  https://github.com/yeletsyungg/my-python-app  !
+4.  https://github.com/yeletsyungg/my-node-app  !
+5.  https://github.com/yeletsyungg/my-go-app  !
+6.  https://github.com/yeletsyungg/my-first-cicd  !
+
+
+
+
+
+
+
+
+>>>>>>> eb85ff6e17fc81da0573578d9b97a6501a1d336a
