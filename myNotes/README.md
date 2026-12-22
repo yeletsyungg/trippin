@@ -17,7 +17,7 @@
 | --- | --- | --- |
 | 🗄️ MySQL Projects | Базы данных, SQL-запросы, представления, нормализация и алиасы | [Открыть](https://github.com/yeletsyungg/trippin/blob/main/myNotes/mysql-projects/README.md) |
 | 🔗 CI/CD Projects | GitHub Actions, пайплайны и автоматизация сборки проектов | [Открыть](https://github.com/yeletsyungg/trippin/tree/main/myNotes/ci-cd-projects) |
-| 📦 Docker Compose Projects | Развёртывание и управление приложениями в контейнерах | [Открыть](path/to/docker) |
+| 📦 Docker Compose Projects | Развёртывание и управление приложениями в контейнерах | [Открыть](docker-compose-projects) |
 | ⌨️ MyScript | Скрипты и утилиты для Windows, Linux и macOS | [Открыть](path/to/script) |
 
 ---
